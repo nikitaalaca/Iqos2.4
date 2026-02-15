@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Stick Catch</title>
+  <meta name="theme-color" content="#0b0e13">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="c"></canvas>
+
+    <div id="hud">
+      <div class="hud-left">
+        <div class="hud-label">SCORE: <span id="score">00000</span></div>
+        <div class="hud-label">BEST: <span id="best">00000</span></div>
+      </div>
+
+      <div class="hud-right">
+        <div class="hud-label">LEVEL: <span id="level">1</span></div>
+        <div class="hud-label">TIME: <span id="time">015</span></div>
+        <div class="hud-label">LIVES: <span id="lives">❤❤❤</span></div>
+      </div>
+    </div>
+
+    <div id="overlay" class="hidden">
+      <div class="panel">
+        <div class="title" id="ovTitle">STICK CATCH</div>
+        <div class="subtitle" id="ovSub">Tap to start</div>
+
+        <div class="buttons">
+          <button id="btnPlay" class="primary">PLAY</button>
+          <button id="btnHow">HOW</button>
+          <button id="btnSound" aria-label="Sound toggle">🔊</button>
+        </div>
+
+        <div id="how" class="how hidden">
+          <div class="how-row"><b>Цель:</b> ловить падающие “стики” ведром.</div>
+          <div class="how-row"><b>Управление:</b> свайп/перетаскивание по экрану или стрелки на клавиатуре.</div>
+          <div class="how-row"><b>Уровни:</b> каждые 15 секунд сложность растёт.</div>
+          <div class="how-row"><b>Жизни:</b> 3 промаха = Game Over.</div>
+          <div class="how-row small">Совет: держись под “кидающими” — так легче ловить серии.</div>
+        </div>
+
+        <div class="footer">
+          <span class="pill">Telegram Mini App</span>
+          <span class="pill">GitHub Pages ready</span>
+          <span class="pill">No external assets</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="hidden"></div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
